@@ -6,7 +6,7 @@ I'm a computer science student at UC Davis (B.S. 2027, minor in Business Studies
 
 ## Products
 
-**[Alongside](https://apps.apple.com/us/app/alongside-study-partner/id6833727213)** · live on the App Store<br>
+**[Alongside](https://apps.apple.com/us/app/alongside-study-partner/id6833727213)** · live on the App Store · [how it was built](https://github.com/arnavUCD/alongside-showcase)<br>
 Shared class spaces that turn everyone's notes and slides into cited study guides and a personal course book. Built by a team of four. I wrote the AI study features, course import and class notes, and ran the App Store release.<br>
 `Swift` `SwiftUI` `Python` `Flask` `App Engine` `Claude API`
 
