@@ -36,3 +36,15 @@ A 99% accurate classifier, and an audit of why that number is misleading: nearly
 
 - **Fonabit AI**, Software Engineer Intern (Jun–Sep 2026): MCP servers and multi-agent workflows over CRM data
 - **Pixabits Technologies**, Software Developer Intern (Jun–Aug 2025): backend services and REST APIs in Python and Java
+
+## Skills
+
+- **Languages:** Python, Swift, TypeScript, Java, C, C++, SQL
+- **AI and machine learning:** PyTorch, scikit-learn, Claude API, LangGraph, MCP, NLP, signal processing
+- **Apps and backend:** SwiftUI, React, Next.js, FastAPI, Flask, PostgreSQL, Google Cloud, Docker
+- **Testing and delivery:** pytest, XCTest, GitHub Actions, App Store releases
+
+## Education
+
+**University of California, Davis**, B.S. Computer Science, minor in Business Studies (expected June 2027)<br>
+Dean's List, College of Engineering, Spring 2024
